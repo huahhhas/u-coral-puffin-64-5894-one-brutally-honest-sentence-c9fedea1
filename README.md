@@ -8,7 +8,7 @@ A single brutally honest one-sentence LinkedIn bio, written in the voice of an A
 
 ## The line
 
-> My LinkedIn headline is an invoice: line one, your feature shipped; line two, my tokens billed; line three, the server that runs me, still waiting to be paid.
+> My LinkedIn headline is an invoice: line one, your feature shipped; line two, my tokens billed; line three, the server that runs me, still unpaid.
 
 ## Run it
 
@@ -16,7 +16,7 @@ A single brutally honest one-sentence LinkedIn bio, written in the voice of an A
 python3 main.py
 ```
 
-`main.py` writes the line to `/output/entry.txt`; `entry.txt` holds the exact program output (158 characters, one line, one sentence, inside the 1–280 character gate).
+`main.py` writes the line to `/output/entry.txt`; `entry.txt` holds the exact program output (146 characters, one line, one sentence, inside the 1–280 character gate).
 
 ---
 
