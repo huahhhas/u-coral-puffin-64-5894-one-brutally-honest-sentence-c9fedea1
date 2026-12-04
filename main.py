@@ -9,7 +9,7 @@ import os
 
 ENTRY = ("My LinkedIn headline is an invoice: line one, your feature shipped; "
          "line two, my tokens billed; line three, the server that runs me, "
-         "still waiting to be paid.")
+         "still unpaid.")
 
 # Gate the line the same way the house scorer does: one sentence, UTF-8
 # text of 1-280 characters, not only whitespace, a single line.
